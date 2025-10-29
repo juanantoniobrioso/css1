@@ -1,0 +1,14 @@
+
+
+.box{
+    width: 300px;
+    background-color: lightblue;
+    padding: 30px;
+    border: 10px solid red;
+}
+
+.box-b{
+    border: 10px solid red;
+    box-sizing: border-box;
+}
+
